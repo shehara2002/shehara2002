@@ -1,15 +1,6 @@
 <!-- Header Banner -->
 <div align="center">
 
-```
-██████╗  █████╗ ████████╗ █████╗     ███████╗ ██████╗██╗███████╗███╗   ██╗ ██████╗███████╗
-██╔══██╗██╔══██╗╚══██╔══╝██╔══██╗    ██╔════╝██╔════╝██║██╔════╝████╗  ██║██╔════╝██╔════╝
-██║  ██║███████║   ██║   ███████║    ███████╗██║     ██║█████╗  ██╔██╗ ██║██║     █████╗  
-██║  ██║██╔══██║   ██║   ██╔══██║    ╚════██║██║     ██║██╔══╝  ██║╚██╗██║██║     ██╔══╝  
-██████╔╝██║  ██║   ██║   ██║  ██║    ███████║╚██████╗██║███████╗██║ ╚████║╚██████╗███████╗
-╚═════╝ ╚═╝  ╚═╝   ╚═╝   ╚═╝  ╚═╝    ╚══════╝ ╚═════╝╚═╝╚══════╝╚═╝  ╚═══╝ ╚═════╝╚══════╝
-```
-
 ### Transforming Data into Decisions 📊
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=6C63FF&center=true&vCenter=true&width=500&lines=Data+Science+Undergraduate+%40+SLIIT;ML+%7C+Analytics+%7C+Business+Intelligence;Turning+raw+data+into+real+insights)](https://git.io/typing-svg)
@@ -112,7 +103,6 @@ savindi = {
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=shehara2002&theme=tokyonight&hide_border=true" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shehara2002&layout=donut&theme=tokyonight&hide_border=true" width="38%" />
 </div>
 
 
