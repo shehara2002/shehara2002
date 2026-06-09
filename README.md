@@ -37,43 +37,27 @@ savindi = {
 
 ---
 
-## 🧰 My Toolkit
-
-<table>
-<tr>
-<td valign="top" width="33%">
-
-**Languages**
-```
-Python      ████████████  ★★★★☆
-R           ████████░░░░  ★★★☆☆
-SQL         ████████░░░░  ★★★☆☆
-```
-
-</td>
-<td valign="top" width="33%">
-
-**Analytics & BI**
-```
-Power BI    ████████████  ★★★★☆
-Excel       ████████░░░░  ★★★☆☆
-SSIS / SSAS ████████░░░░  ★★★☆☆
-```
-
-</td>
-<td valign="top" width="33%">
-
-**ML Libraries**
-```
-pandas      ████████████  ★★★★☆
-scikit-learn████████░░░░  ★★★☆☆
-seaborn     ████████░░░░  ★★★☆☆
-```
-
-</td>
-</tr>
-</table>
-
+## 🛠️ Tech Stack
+ 
+**Languages & Tools**
+ 
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+ 
+**Data & BI Tools**
+ 
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoft-excel&logoColor=white)
+![SSIS](https://img.shields.io/badge/SSIS-CC2927?style=flat-square&logo=microsoft-sql-server&logoColor=white)
+![SSAS](https://img.shields.io/badge/SSAS-CC2927?style=flat-square&logo=microsoft-sql-server&logoColor=white)
+ 
+**Libraries**
+ 
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-3776AB?style=flat-square&logo=python&logoColor=white)
 ---
 
 ## 🗂️ Project Portfolio
@@ -131,11 +115,7 @@ seaborn     ████████░░░░  ★★★☆☆
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shehara2002&layout=donut&theme=tokyonight&hide_border=true" width="38%" />
 </div>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shehara2002&theme=tokyo-night&hide_border=true" width="95%" />
-</div>
 
----
 
 ## 🌐 Find Me Here
 
